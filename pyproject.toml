@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "leaklab"
+version = "0.1.0"
+description = "Privacy-preserving medical imaging, audited with real attacks: membership inference, DP-SGD, and DP synthetic data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sasan Ardaneh" }]
+keywords = ["differential-privacy", "membership-inference", "medical-imaging", "dp-sgd", "synthetic-data"]
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.1",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+data = ["medmnist>=3.0"]            # for the real PneumoniaMNIST dataset
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+leaklab-demo = "leaklab.cli:main"
+
+[project.urls]
+Homepage = "https://sasanica.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/leaklab"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
