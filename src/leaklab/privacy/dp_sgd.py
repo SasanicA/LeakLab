@@ -32,7 +32,6 @@ DP-SGD estimate rather than a sampler-exact one.
 
 from __future__ import annotations
 
-import copy
 from dataclasses import dataclass
 from typing import Callable, Dict, Optional, Tuple
 

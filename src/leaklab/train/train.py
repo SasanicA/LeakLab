@@ -17,7 +17,6 @@ them inconsistently.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 from typing import Dict, Optional
 
 import numpy as np
@@ -46,7 +45,6 @@ def train_plain(
     fast). Returns (model, info) with a tiny info dict so private and non-private
     runs report in the same shape.
     """
-    device = x.device
     rng = np.random.default_rng(seed)
     torch.manual_seed(seed)
     idx = np.asarray(train_idx)

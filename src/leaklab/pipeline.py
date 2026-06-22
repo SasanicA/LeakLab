@@ -36,7 +36,7 @@ from .models.generator import (
     ConditionalVAE, reconstruction_loss_per_example, sample_synthetic, train_vae_plain, vae_single_loss,
 )
 from .privacy.dp_sgd import DPConfig, train_dp, train_dp_loop
-from .train.train import evaluate, predict_proba, train_plain, true_label_confidence
+from .train.train import evaluate, train_plain, true_label_confidence
 
 
 def _f(x) -> float:

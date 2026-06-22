@@ -26,7 +26,7 @@ from pathlib import Path
 from typing import Tuple
 
 from .data.synthetic_images import CohortConfig
-from .privacy.dp_sgd import DPConfig, TrainConfig
+from .privacy.dp_sgd import TrainConfig
 
 __version__ = "0.1.0"
 

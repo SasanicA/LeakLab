@@ -39,7 +39,7 @@ from typing import Callable, Dict, Tuple
 
 import numpy as np
 
-from ..eval.metrics import attack_report, logit_confidence
+from ..eval.metrics import attack_report
 
 
 @dataclass
